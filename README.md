@@ -144,3 +144,5 @@ docker compose down -v     # also drop backend volumes
 - **Search returns 404** — rebuild the proxy: `docker compose up -d --build sanitizer-proxy`.
 - **Provider call returns 401** — set the host secret (`sbx secret set -g <provider>`) and recreate the sandbox.
 - **Weak/no search results** — set `SEARXNG_ENDPOINT` in `.env`; otherwise Firecrawl falls back to rate-limited Google scraping.
+
+- Documentation updated for clarity
