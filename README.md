@@ -147,3 +147,6 @@ docker compose down -v     # also drop backend volumes
 
 ## Contributing
 PRs welcome!
+
+<!-- Contributor: Arvuno - documentation update -->
+
